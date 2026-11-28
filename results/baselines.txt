@@ -1,0 +1,17 @@
+validation data, efficiencies in %
+FPR     signal               sum      MET  sum+MET
+0.01    A -> 4l            20.15     0.91    15.47
+0.01    LQ -> b tau        22.21     4.39    18.88
+0.01    h0 -> tau tau      21.80    10.51    21.86
+0.01    h+ -> tau nu       42.52    34.57    47.25
+        thresholds (GeV): sum 258, MET 101, sum+MET 328
+0.001   A -> 4l             2.94     0.18     2.23
+0.001   LQ -> b tau         1.58     0.51     1.39
+0.001   h0 -> tau tau       2.93     2.36     3.14
+0.001   h+ -> tau nu        6.66     9.81     8.26
+        thresholds (GeV): sum 599, MET 177, sum+MET 707
+0.0001  A -> 4l             0.33     0.03     0.23
+0.0001  LQ -> b tau         0.06     0.04     0.05
+0.0001  h0 -> tau tau       0.17     0.34     0.21
+0.0001  h+ -> tau nu        0.67     1.49     0.81
+        thresholds (GeV): sum 1232, MET 314, sum+MET 1411

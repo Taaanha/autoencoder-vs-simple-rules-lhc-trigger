@@ -1,0 +1,21 @@
+largest input value: 1.388; typical non-zero input: 0.621
+seed 0 bits 8: inputs rounded to zero   0.4%  score == 'zero output' score for   0.0% of events  correlation 0.851
+seed 0 bits 6: inputs rounded to zero   1.7%  score == 'zero output' score for   0.0% of events  correlation 0.598
+seed 0 bits 4: inputs rounded to zero   7.7%  score == 'zero output' score for   0.0% of events  correlation 0.408
+seed 0 bits 2: inputs rounded to zero  63.1%  score == 'zero output' score for   0.0% of events  correlation 0.814
+seed 1 bits 8: inputs rounded to zero   0.4%  score == 'zero output' score for   0.0% of events  correlation 0.848
+seed 1 bits 6: inputs rounded to zero   1.7%  score == 'zero output' score for   0.0% of events  correlation 0.459
+seed 1 bits 4: inputs rounded to zero   7.7%  score == 'zero output' score for   0.0% of events  correlation 0.037
+seed 1 bits 2: inputs rounded to zero  63.1%  score == 'zero output' score for   0.0% of events  correlation 0.863
+seed 2 bits 8: inputs rounded to zero   0.4%  score == 'zero output' score for   0.0% of events  correlation 0.854
+seed 2 bits 6: inputs rounded to zero   1.7%  score == 'zero output' score for   0.0% of events  correlation 0.570
+seed 2 bits 4: inputs rounded to zero   7.7%  score == 'zero output' score for   0.0% of events  correlation 0.085
+seed 2 bits 2: inputs rounded to zero  63.1%  score == 'zero output' score for   0.0% of events  correlation 0.912
+seed 3 bits 8: inputs rounded to zero   0.4%  score == 'zero output' score for   0.0% of events  correlation 0.848
+seed 3 bits 6: inputs rounded to zero   1.7%  score == 'zero output' score for   0.0% of events  correlation 0.558
+seed 3 bits 4: inputs rounded to zero   7.7%  score == 'zero output' score for   0.0% of events  correlation -0.164
+seed 3 bits 2: inputs rounded to zero  63.1%  score == 'zero output' score for   0.0% of events  correlation 0.972
+seed 4 bits 8: inputs rounded to zero   0.4%  score == 'zero output' score for   0.0% of events  correlation 0.845
+seed 4 bits 6: inputs rounded to zero   1.7%  score == 'zero output' score for   0.0% of events  correlation 0.566
+seed 4 bits 4: inputs rounded to zero   7.7%  score == 'zero output' score for   0.0% of events  correlation 0.267
+seed 4 bits 2: inputs rounded to zero  63.1%  score == 'zero output' score for   0.0% of events  correlation 0.944

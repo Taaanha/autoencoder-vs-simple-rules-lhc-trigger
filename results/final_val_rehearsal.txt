@@ -1,0 +1,71 @@
+size 1 done
+size 3 done
+size 8 done
+size 16 done
+bits seed 0 done
+bits seed 1 done
+bits seed 2 done
+bits seed 3 done
+bits seed 4 done
+resample 50/200
+resample 100/200
+resample 150/200
+resample 200/200
+
+Primary model (size 3) vs each simple guard, split = val
+  sum pT             ahead  9  behind  2  no clear difference  1
+  MET                ahead  9  behind  2  no clear difference  1
+  sum+MET            ahead  9  behind  3  no clear difference  0
+  squared inputs     ahead  7  behind  2  no clear difference  3
+  squared pT inputs  ahead  8  behind  3  no clear difference  1
+  jet count          ahead 11  behind  0  no clear difference  1
+
+Against the best simple guard per case (favours the simple side)
+rate    signal          best guard              it      AE   95% interval of AE - guard  verdict
+0.01    A -> 4l         squared inputs       37.04   46.59 [    +9.237,     +9.941]  ahead
+0.01    LQ -> b tau     jet count            37.48   38.11 [    +0.151,     +1.093]  ahead
+0.01    h0 -> tau tau   squared pT inputs    25.83   24.04 [    -2.016,     -1.552]  behind
+0.01    h+ -> tau nu    squared pT inputs    56.21   45.22 [   -11.376,    -10.558]  behind
+0.001   A -> 4l         squared inputs        4.80    5.92 [    +0.902,     +1.398]  ahead
+0.001   LQ -> b tau     squared inputs        2.76    3.31 [    +0.420,     +0.705]  ahead
+0.001   h0 -> tau tau   squared inputs        4.37    4.31 [    -0.169,     +0.082]  no clear difference
+0.001   h+ -> tau nu    MET                   9.80    5.75 [    -4.749,     -3.330]  behind
+0.0001  A -> 4l         sum pT                0.31    0.34 [    -0.098,     +0.118]  no clear difference
+0.0001  LQ -> b tau     squared inputs        0.11    0.14 [    +0.016,     +0.054]  ahead
+0.0001  h0 -> tau tau   jet count             0.42    0.42 [    -0.068,     +0.065]  no clear difference
+0.0001  h+ -> tau nu    MET                   1.48    0.35 [    -1.416,     -0.934]  behind
+{'ahead': 5, 'behind': 4, 'no clear difference': 3}
+
+Bits (size 3), mean efficiency in % over 5 seeds
+rate 0.01        32      16      12      10       8       6       4       2
+  A -> 4l           46.59   46.59   46.59   46.46   46.43   22.71    2.68   20.42
+  LQ -> b tau       38.11   38.11   38.11   38.05   37.79   18.32    2.68   22.34
+  h0 -> tau tau     24.04   24.04   24.04   24.01   23.97   13.57    2.56   18.90
+  h+ -> tau nu      45.22   45.23   45.22   45.24   44.86   23.34    3.16   35.04
+rate 0.001        32      16      12      10       8       6       4       2
+  A -> 4l            5.92    5.92    5.92    5.90    6.00    3.83    0.37    4.34
+  LQ -> b tau        3.31    3.31    3.30    3.31    3.30    2.30    0.33    3.04
+  h0 -> tau tau      4.31    4.31    4.31    4.32    4.29    2.85    0.38    3.95
+  h+ -> tau nu       5.75    5.75    5.74    5.77    5.72    3.96    0.45    5.78
+rate 0.0001        32      16      12      10       8       6       4       2
+  A -> 4l            0.34    0.33    0.33    0.33    0.35    0.38    0.07    0.51
+  LQ -> b tau        0.14    0.14    0.14    0.14    0.15    0.18    0.07    0.19
+  h0 -> tau tau      0.42    0.42    0.42    0.42    0.42    0.37    0.07    0.45
+  h+ -> tau nu       0.35    0.35    0.35    0.35    0.35    0.40    0.10    0.44
+
+Sizes, mean efficiency in % over 5 seeds
+rate 0.01         1       3       8      16
+  A -> 4l           49.18   46.59   51.77   59.79
+  LQ -> b tau       37.87   38.11   36.51   38.44
+  h0 -> tau tau     24.38   24.04   22.95   24.60
+  h+ -> tau nu      42.80   45.22   41.47   43.41
+rate 0.001         1       3       8      16
+  A -> 4l            7.51    5.92    8.36    7.22
+  LQ -> b tau        3.78    3.31    3.86    3.53
+  h0 -> tau tau      4.40    4.31    4.40    4.29
+  h+ -> tau nu       5.93    5.75    5.71    5.31
+rate 0.0001         1       3       8      16
+  A -> 4l            0.48    0.34    0.54    0.37
+  LQ -> b tau        0.16    0.14    0.19    0.17
+  h0 -> tau tau      0.41    0.42    0.49    0.48
+  h+ -> tau nu       0.36    0.35    0.35    0.32

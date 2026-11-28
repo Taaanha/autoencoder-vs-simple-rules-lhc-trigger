@@ -1,0 +1,30 @@
+epoch  1  training error 0.01513  validation error 0.01193  (16s)
+epoch  2  training error 0.01147  validation error 0.01105  (18s)
+epoch  3  training error 0.01068  validation error 0.01036  (18s)
+epoch  4  training error 0.01022  validation error 0.01007  (18s)
+epoch  5  training error 0.00996  validation error 0.00986  (19s)
+epoch  6  training error 0.00978  validation error 0.00969  (18s)
+epoch  7  training error 0.00961  validation error 0.00953  (17s)
+epoch  8  training error 0.00950  validation error 0.00944  (17s)
+epoch  9  training error 0.00941  validation error 0.00937  (18s)
+epoch 10  training error 0.00935  validation error 0.00929  (17s)
+
+doorway=1 seed=3  (validation data)
+
+FPR 0.01   signal            simple  autoencoder
+           A -> 4l           20.15%       49.92%
+           LQ -> b tau       22.21%       39.53%
+           h0 -> tau tau     21.80%       25.37%
+           h+ -> tau nu      42.52%       44.47%
+
+FPR 0.001   signal            simple  autoencoder
+           A -> 4l            2.94%        7.61%
+           LQ -> b tau        1.58%        4.06%
+           h0 -> tau tau      2.93%        4.61%
+           h+ -> tau nu       6.66%        6.25%
+
+FPR 0.0001   signal            simple  autoencoder
+           A -> 4l            0.33%        0.46%
+           LQ -> b tau        0.06%        0.17%
+           h0 -> tau tau      0.17%        0.44%
+           h+ -> tau nu       0.67%        0.39%

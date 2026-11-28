@@ -1,0 +1,2 @@
+# Keep bytes exactly as they are, so the recorded file hashes stay valid.
+* -text
